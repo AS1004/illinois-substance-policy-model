@@ -1,0 +1,11 @@
+policy,parameter,description,low,central,high,unit,source_id,basis
+bac,effect,Reduction in alcohol-involved deaths,0.0,0.044,0.088,share,IIHS;FARS,"High: published Utah estimate at face value. Low: no effect. Central: half, because the Utah test in this project finds no lasting drop in deaths"
+bac,arrest_increase,Increase in DUI arrests,0.0,0.098,0.125,share,UTDPS,"Central: share of Utah arrests with a known BAC that fell at .05-.07, SFY2020-23. High: growth in all Utah DUI arrests, SFY2019-23"
+bac,cost_share,Share of full conviction cost borne per arrest,0.379,0.574,0.962,share,SOS,Low: convictions only. Central: supervision at one-third cost (judgment). High: supervision at full cost
+bac,gov_per_arrest,Public processing cost per added arrest,1286.0,1628.0,9584.0,USD,SPAC;CPI,2024 dollars. Low: police only. Central: police plus misdemeanor court. High: police plus lowest felony court cost
+kratom,sales_scale,Illinois lost sales relative to Tennessee per-capita estimate,0.5,1.0,2.0,multiple,NSDUH,Central: past-year kratom use is 0.7% in both the Midwest and South. The width of the range is judgment
+kratom,margin,Seller margin lost per dollar of sales,0.28,0.329,0.446,share,ARTS,Low: grocery stores. Central: health and personal care stores. High: sporting goods and hobby stores
+kratom,elasticity,Price elasticity of demand (absolute value),0.4,1.0,2.2,ratio,NBER;ECIG,Low: cigarettes. High: e-cigarettes. Central: between the two (geometric mean is 0.94)
+kratom,enforcement,Illinois public enforcement cost,501180.0,2589230.0,16406290.0,USD per year,TFP;TN1647;NC468,Low: jail cost of Tennessee's enacted ban. Central: plus NC enforcement staffing. High: TN felony bill plus NC staffing. All population-scaled
+kratom,il_deaths,Illinois kratom-attributable deaths per year,3.4,18.7,34.0,deaths,CDCMAP;FOX,High: all 34 Illinois overdose deaths with kratom detected in 2025. Low: 10% of them (IDPH says over 90% involve other substances). Central: midpoint (judgment)
+kratom,effectiveness,Share of those deaths a ban prevents,0.0,0.347,0.694,share,RITA,"High: cross-state gap at face value (1 - 1/3.27). Low: no effect. Central: half, the same rule used for the BAC limit"

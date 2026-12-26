@@ -1,0 +1,110 @@
+period,geography,indicator,value,unit,evidence_type,source_id,definition
+2022,Illinois,sos_alcohol_related_deaths,292.0,deaths,observed,SOS,Secretary of State definition; NOT comparable with FARS imputed series
+2019,Utah,alcohol_related_fatal_crashes,26.0,crashes,observed,UTDPS,State definition; not comparable with FARS imputed series
+2020,Utah,alcohol_related_fatal_crashes,45.0,crashes,observed,UTDPS,State definition; not comparable with FARS imputed series
+2021,Utah,alcohol_related_fatal_crashes,55.0,crashes,observed,UTDPS,State definition; not comparable with FARS imputed series
+2022,Utah,alcohol_related_fatal_crashes,60.0,crashes,observed,UTDPS,State definition; not comparable with FARS imputed series
+2023,Utah,alcohol_related_fatal_crashes,40.0,crashes,observed,UTDPS,State definition; not comparable with FARS imputed series
+2020,Illinois,dui_arrests,20131.0,arrests,observed,SOS,DUI arrests recorded by Secretary of State
+2021,Illinois,dui_arrests,21735.0,arrests,observed,SOS,DUI arrests recorded by Secretary of State
+2022,Illinois,dui_arrests,21203.0,arrests,observed,SOS,DUI arrests recorded by Secretary of State
+2022,Illinois,dui_dispositions_reported,5995.0,cases,observed,SOS,Only 28% of cases had a disposition reported
+2022,Illinois,dui_convictions,2274.0,cases,observed,SOS,Convictions among reported dispositions
+2022,Illinois,dui_court_supervision,3495.0,cases,observed,SOS,Court supervision among reported dispositions
+SFY2020,Utah,dui_arrests_bac_under_05,275.0,arrests,observed,UTDPS,Arrests with a reported BAC result only
+SFY2021,Utah,dui_arrests_bac_under_05,150.0,arrests,observed,UTDPS,Arrests with a reported BAC result only
+SFY2022,Utah,dui_arrests_bac_under_05,463.0,arrests,observed,UTDPS,Arrests with a reported BAC result only
+SFY2023,Utah,dui_arrests_bac_under_05,269.0,arrests,observed,UTDPS,Arrests with a reported BAC result only
+SFY2020,Utah,dui_arrests_bac_05_07,488.0,arrests,observed,UTDPS,Arrests with a reported BAC result only
+SFY2021,Utah,dui_arrests_bac_05_07,387.0,arrests,observed,UTDPS,Arrests with a reported BAC result only
+SFY2022,Utah,dui_arrests_bac_05_07,320.0,arrests,observed,UTDPS,Arrests with a reported BAC result only
+SFY2023,Utah,dui_arrests_bac_05_07,516.0,arrests,observed,UTDPS,Arrests with a reported BAC result only
+SFY2020,Utah,dui_arrests_bac_08_plus,4273.0,arrests,observed,UTDPS,Arrests with a reported BAC result only
+SFY2021,Utah,dui_arrests_bac_08_plus,3604.0,arrests,observed,UTDPS,Arrests with a reported BAC result only
+SFY2022,Utah,dui_arrests_bac_08_plus,3021.0,arrests,observed,UTDPS,Arrests with a reported BAC result only
+SFY2023,Utah,dui_arrests_bac_08_plus,3740.0,arrests,observed,UTDPS,Arrests with a reported BAC result only
+SFY2019,Utah,dui_arrests_total,9995.0,arrests,observed,UTDPS,"All DUI arrests, state fiscal year"
+SFY2020,Utah,dui_arrests_total,10532.0,arrests,observed,UTDPS,"All DUI arrests, state fiscal year"
+SFY2021,Utah,dui_arrests_total,10619.0,arrests,observed,UTDPS,"All DUI arrests, state fiscal year"
+SFY2022,Utah,dui_arrests_total,10412.0,arrests,observed,UTDPS,"All DUI arrests, state fiscal year"
+SFY2023,Utah,dui_arrests_total,11246.0,arrests,observed,UTDPS,"All DUI arrests, state fiscal year"
+2017,Illinois,police_cost_per_arrest,1005.0,USD,agency estimate,SPAC,"2017 dollars, all crime types"
+2017,Illinois,court_cost_misdemeanor,267.0,USD,agency estimate,SPAC,"2017 dollars, lowest listed court and legal cost per arrest, read as misdemeanor"
+2017,Illinois,court_cost_low_felony,6484.0,USD,agency estimate,SPAC,"2017 dollars, next lowest listed cost, read as lowest felony tier"
+2017,United States,cpi,245.12,index,observed,CPI,CPI-U annual average
+2024,United States,cpi,313.689,index,observed,CPI,CPI-U annual average
+2019,Midwest,past_year_kratom_use,0.7,percent,survey estimate,NSDUH,People aged 12 and older
+2019,South,past_year_kratom_use,0.7,percent,survey estimate,NSDUH,People aged 12 and older
+2022,United States,gross_margin_grocery,28.0,percent of sales,survey estimate,ARTS,Store-type average
+2022,United States,gross_margin_health_personal_care,32.9,percent of sales,survey estimate,ARTS,Store-type average
+2022,United States,gross_margin_sporting_hobby,44.6,percent of sales,survey estimate,ARTS,Store-type average
+2010-2023,United States,severe_outcome_ratio_no_ban_vs_ban,3.19,rate ratio,published estimate,COMST,"Poison-center severe outcomes, unrestricted vs. ban states"
+2024,Illinois,dui_cost_insurance,6000.0,USD per conviction,agency estimate,SOS,"Component of $18,130 average cost of a DUI conviction; fact-book edition year"
+2024,Illinois,dui_cost_legal,2000.0,USD per conviction,agency estimate,SOS,"Component of $18,130 average cost of a DUI conviction; fact-book edition year"
+2024,Illinois,dui_cost_court,3600.0,USD per conviction,agency estimate,SOS,"Component of $18,130 average cost of a DUI conviction; fact-book edition year"
+2024,Illinois,dui_cost_income_loss,4230.0,USD per conviction,agency estimate,SOS,"Component of $18,130 average cost of a DUI conviction; fact-book edition year"
+2024,Illinois,dui_cost_rehab,300.0,USD per conviction,agency estimate,SOS,"Component of $18,130 average cost of a DUI conviction; fact-book edition year"
+2024,Illinois,dui_cost_reinstatement,580.0,USD per conviction,agency estimate,SOS,"Component of $18,130 average cost of a DUI conviction; fact-book edition year"
+2024,Illinois,dui_cost_baiid,1420.0,USD per conviction,agency estimate,SOS,"Component of $18,130 average cost of a DUI conviction; fact-book edition year"
+2015,United States,kratom_reports_single,168.0,reports,observed,MMWRS,"Poison-center exposure reports, kratom only"
+2015,United States,kratom_reports_multiple,90.0,reports,observed,MMWRS,"Poison-center exposure reports, kratom plus other substances"
+2016,United States,kratom_reports_single,318.0,reports,observed,MMWRS,"Poison-center exposure reports, kratom only"
+2016,United States,kratom_reports_multiple,178.0,reports,observed,MMWRS,"Poison-center exposure reports, kratom plus other substances"
+2017,United States,kratom_reports_single,449.0,reports,observed,MMWRS,"Poison-center exposure reports, kratom only"
+2017,United States,kratom_reports_multiple,247.0,reports,observed,MMWRS,"Poison-center exposure reports, kratom plus other substances"
+2018,United States,kratom_reports_single,772.0,reports,observed,MMWRS,"Poison-center exposure reports, kratom only"
+2018,United States,kratom_reports_multiple,440.0,reports,observed,MMWRS,"Poison-center exposure reports, kratom plus other substances"
+2019,United States,kratom_reports_single,862.0,reports,observed,MMWRS,"Poison-center exposure reports, kratom only"
+2019,United States,kratom_reports_multiple,493.0,reports,observed,MMWRS,"Poison-center exposure reports, kratom plus other substances"
+2020,United States,kratom_reports_single,770.0,reports,observed,MMWRS,"Poison-center exposure reports, kratom only"
+2020,United States,kratom_reports_multiple,512.0,reports,observed,MMWRS,"Poison-center exposure reports, kratom plus other substances"
+2021,United States,kratom_reports_single,879.0,reports,observed,MMWRS,"Poison-center exposure reports, kratom only"
+2021,United States,kratom_reports_multiple,606.0,reports,observed,MMWRS,"Poison-center exposure reports, kratom plus other substances"
+2022,United States,kratom_reports_single,788.0,reports,observed,MMWRS,"Poison-center exposure reports, kratom only"
+2022,United States,kratom_reports_multiple,520.0,reports,observed,MMWRS,"Poison-center exposure reports, kratom plus other substances"
+2023,United States,kratom_reports_single,794.0,reports,observed,MMWRS,"Poison-center exposure reports, kratom only"
+2023,United States,kratom_reports_multiple,605.0,reports,observed,MMWRS,"Poison-center exposure reports, kratom plus other substances"
+2024,United States,kratom_reports_single,907.0,reports,observed,MMWRS,"Poison-center exposure reports, kratom only"
+2024,United States,kratom_reports_multiple,616.0,reports,observed,MMWRS,"Poison-center exposure reports, kratom plus other substances"
+2025,United States,kratom_reports_single,2229.0,reports,observed,MMWRS,"Poison-center exposure reports, kratom only"
+2025,United States,kratom_reports_multiple,1205.0,reports,observed,MMWRS,"Poison-center exposure reports, kratom plus other substances"
+2025,United States,kratom_detected_deaths,1216.0,deaths,observed,CDCK,"Overdose deaths with kratom detected, 47 jurisdictions, SUDORS"
+2025,United States,kratom_involved_deaths,1011.0,deaths,derived,CDCK,"83.1% of 1,216: medical examiner or coroner listed kratom as causing or contributing"
+2025,United States,kratom_only_deaths,163.0,deaths,derived,CDCK,"13.4% of 1,216: kratom the only drug involved"
+2018,Illinois,kratom_deaths_idph,34.0,deaths,observed,IDPH,"Deaths involving kratom, Illinois Department of Public Health vital records"
+2019,Illinois,kratom_deaths_idph,52.0,deaths,observed,IDPH,"Deaths involving kratom, Illinois Department of Public Health vital records"
+2020,Illinois,kratom_deaths_idph,64.0,deaths,observed,IDPH,"Deaths involving kratom, Illinois Department of Public Health vital records"
+2021,Illinois,kratom_deaths_idph,72.0,deaths,observed,IDPH,"Deaths involving kratom, Illinois Department of Public Health vital records"
+2022,Illinois,kratom_deaths_idph,46.0,deaths,observed,IDPH,"Deaths involving kratom, Illinois Department of Public Health vital records"
+2023,Illinois,kratom_deaths_idph,49.0,deaths,observed,IDPH,"Deaths involving kratom, Illinois Department of Public Health vital records"
+2018,"Tazewell County, IL",kratom_deaths_idph,3.0,deaths,observed,IDPH,Deaths involving kratom
+2019,"Tazewell County, IL",kratom_deaths_idph,0.0,deaths,observed,IDPH,Deaths involving kratom
+2020,"Tazewell County, IL",kratom_deaths_idph,0.0,deaths,observed,IDPH,Deaths involving kratom
+2021,"Tazewell County, IL",kratom_deaths_idph,2.0,deaths,observed,IDPH,Deaths involving kratom
+2022,"Tazewell County, IL",kratom_deaths_idph,0.0,deaths,observed,IDPH,Deaths involving kratom
+2023,"Tazewell County, IL",kratom_deaths_idph,6.0,deaths,observed,IDPH,Deaths involving kratom
+2020-2024,United States,irr_regulated_vs_banned,3.27,rate ratio,published estimate,RITA,Kratom-detected overdose deaths; 95% CI 1.78-6.02
+2020-2024,United States,irr_no_policy_vs_banned,4.19,rate ratio,published estimate,RITA,Kratom-detected overdose deaths; 95% CI 2.94-5.98
+2015-2025,United States,kratom_deaths_npds,233.0,deaths,observed,MMWR,Deaths among poison-center kratom reports; kratom not necessarily the cause
+2015-2025,United States,kratom_deaths_npds_multiple,184.0,deaths,observed,MMWR,"Of the 233, reports with other substances"
+2025,United States,kratom_hospitalizations,1087.0,cases,observed,MMWR,538 single-substance + 549 multiple-substance
+2024,United States,vsl,13700000.0,USD,agency estimate,VSL,DOT value of a statistical life
+2025,United States,vsl,14200000.0,USD,agency estimate,VSL,DOT value of a statistical life
+2024,United States,economic_cost_per_traffic_death,2050000.0,USD,agency estimate,NSC,"Economic cost only, no quality-of-life value"
+2019,United States,alcohol_crash_economic_cost,68900000000.0,USD,agency estimate,NHTSADD,Annual economic cost of alcohol-involved crashes
+FY26-27,Tennessee,ban_lost_taxable_sales,18216046.0,USD per year,fiscal-note estimate,TN1649,Taxable sales base used for local revenue loss
+FY26-27,Tennessee,ban_state_revenue_loss,1229002.0,USD per year,fiscal-note estimate,TN1649,General Fund
+FY26-27,Tennessee,ban_local_revenue_loss,501522.0,USD per year,fiscal-note estimate,TN1649,Local government
+FY26-27,Tennessee,ban_incarceration_lower_penalty_bill,34300.0,USD per year,fiscal-note estimate,TN1649,HB1649 summary table
+FY26-27,Tennessee,ban_jail_cost_enacted,285000.0,USD per year,"fiscal-note estimate, as reported",TFP,HB1649 as passed
+FY26-27,Tennessee,ban_incarceration_felony_bill,8142200.0,USD per year,fiscal-note estimate,TN1647,"HB1647, knowing possession a Class D felony"
+FY26-27,North Carolina,regulation_total_state_cost,3098429.0,USD per year,fiscal-note estimate,NC468,"Licensing model, first full year"
+FY25-26,North Carolina,regulation_startup_cost,6278023.0,USD,fiscal-note estimate,NC468,"Licensing model, start-up year"
+FY26-27,North Carolina,regulation_enforcement_staff,1814660.0,USD per year,fiscal-note estimate,NC468,19 enforcement FTE
+FY26-27,North Carolina,regulation_license_revenue,8625000.0,USD per year,fiscal-note estimate,NC468,Paid by businesses
+FY26-27,Colorado,regulation_total_state_cost,409606.0,USD per year,fiscal-note estimate,CO072,Product registration model
+FY26-27,Utah,license_revenue_at_risk,338400.0,USD per year,fiscal-note estimate,UT45,Kratom license revenue lost under S.B. 45
+2024,United States,population,340110988.0,people,official estimate,CENSUS,"Resident population, July 1 2024"
+2024,Illinois,population,12710158.0,people,official estimate,CENSUS,"Resident population, July 1 2024"
+2024,Tennessee,population,7227750.0,people,official estimate,CENSUS,"Resident population, July 1 2024"
+2024,North Carolina,population,11046024.0,people,official estimate,CENSUS,"Resident population, July 1 2024"
