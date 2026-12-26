@@ -1,0 +1,47 @@
+source_id,title,url
+NHTSA24,"NHTSA, State Alcohol-Impaired-Driving Estimates: 2024 Data (DOT HS 813 813)",https://crashstats.nhtsa.dot.gov/Api/Public/ViewPublication/813813
+NHTSA23,"NHTSA, Alcohol-Impaired Driving: 2023 Data (DOT HS 813 713)",https://crashstats.nhtsa.dot.gov/Api/Public/ViewPublication/813713
+NHTSA23S,"NHTSA, Summary of Motor Vehicle Traffic Crashes: 2023 Data (DOT HS 813 762)",https://crashstats.nhtsa.dot.gov/Api/Public/ViewPublication/813762
+NHTSA22,"NHTSA, Alcohol-Impaired Driving: 2022 Data (DOT HS 813 578)",https://crashstats.nhtsa.dot.gov/api/public/viewpublication/813578
+NHTSA20,"NHTSA, Alcohol-Impaired Driving: 2020 Data (DOT HS 813 294)",https://crashstats.nhtsa.dot.gov/Api/Public/Publication/813294
+TVB,"TVB Project Roadblock, Fatalities by State (reprints NHTSA 2023 state table)",https://www.tvb.org/projectroadblock/fatalities-by-state/
+NHTSAUT,NHTSA press release on Utah's .05% law (2022),https://www.nhtsa.gov/press-releases/utah-lower-impaired-driving-law-study
+UTDPS,"Utah Department of Public Safety, Report on Utah's 0.05 BAC Law (June 2024)",https://wtsc.wa.gov/wp-content/uploads/2024/08/JUNE-2024-Report-on-Utahs-0.05-BAC-Law.docx.pdf
+IIHS,"Tippetts & Eichelberger, Extended evaluation of Utah's 0.05% BAC per se law, IIHS preprint, October 2026",https://www.iihs.org/research-areas/bibliography/ref/2382
+NHTSACOST,"NHTSA, Economic and Societal Impact of Motor Vehicle Crashes, 2019: press release (2023)",https://www.nhtsa.gov/press-releases/traffic-crashes-cost-america-billions-2019
+NHTSADD,"NHTSA, Drunk Driving overview page",https://nhtsa.gov/DrunkDriving
+VSL,"U.S. DOT, Departmental Guidance on Valuation of a Statistical Life",https://www.transportation.gov/office-policy/transportation-policy/revised-departmental-guidance-on-valuation-of-a-statistical-life-in-economic-analysis
+NSC,"National Safety Council, Costs of Motor-Vehicle Injuries, 2024",https://injuryfacts.nsc.org/all-injuries/costs/guide-to-calculating-costs/data-details/
+SOS,"Illinois Secretary of State, 2024 Illinois DUI Fact Book",https://prevention.org/Resources/f2d31f34-bf96-43e4-a435-2298cdf232c9/Illinois_DUI_Fact_Book.pdf
+HB4333,"Illinois General Assembly, HB4333 bill status, 104th G.A.",https://ilga.gov/ftp/legislation/104/BillStatus/HTML/10400HB4333.html
+SB3160,"Illinois General Assembly, SB3160 Kratom Prohibition Act bill status, 104th G.A.",https://ilga.gov/Legislation/BillStatus?GAID=18&DocNum=3160&DocTypeID=SB&LegId=165803&SessionID=114
+HB5242,"Illinois General Assembly, HB5242 Kratom Consumer Protection Act bill status, 104th G.A.",https://www.ilga.gov/Legislation/BillStatus?DocNum=5242&GAID=18&DocTypeID=HB&LegId=166936&SessionID=114
+MMWR,"Towers et al., Increases in Kratom-Related Reports to Poison Centers, 2015-2025, CDC MMWR 75(11), 2026",https://www.cdc.gov/mmwr/volumes/75/wr/mm7511a1.htm
+MMWRS,"Towers et al., Supplementary Table 2 (annual counts summed from reason-for-exposure rows)",https://stacks.cdc.gov/view/cdc/253287/cdc_253287_DS3.pdf
+CDCK,"CDC, Kratom and Related Products Situation Summary",https://www.cdc.gov/overdose-prevention/situation-summary/kratom.html
+FARS,"NHTSA, Fatality Analysis Reporting System (FARS), national CSV files, 2007-2024: accident and driver BAC (MIDRVACC) files",https://www.nhtsa.gov/file-downloads?p=nhtsa/downloads/FARS/
+PANEL,"NHTSA, State Alcohol-Impaired-Driving Estimates, nine annual reports covering 2007-2024 (DOT HS 812 483, 812 724, 812 917, 813 106, 813 301, 813 472, 813 579, 813 726, 813 813)",https://crashstats.nhtsa.dot.gov/Api/Public/ViewPublication/813813
+SPAC,"Illinois Governor's Office of Management and Budget, Budgeting for Results Technical Appendix, marginal criminal justice costs",https://budget.illinois.gov/content/dam/soi/en/web/budget/results-first-reports/adult-crime-and-juvenile-justice-domains-technical-appendix.pdf
+NBER,"Cotti et al., The Effects of E-Cigarette Taxes on E-Cigarette Prices and Tobacco Product Sales, NBER Working Paper 26724",https://www.nber.org/papers/w26724.pdf
+ECIG,"Cotti et al., journal version of the same study, 2022 (abstract)",https://pubmed.ncbi.nlm.nih.gov/36103752/
+ARTS,"U.S. Census Bureau, Annual Retail Trade Survey 2022, gross margin by store type, as reprinted by AIMS360",https://www.aims360.com/guides/how-to-get-your-product-in-stores
+NSDUH,"SAMHSA, 2019 National Survey on Drug Use and Health, Table 1.123B, kratom use by region",https://www.samhsa.gov/data/sites/default/files/reports/rpt29394/NSDUHDetailedTabs2019/NSDUHDetTabs1-123pe2019.pdf
+COMST,"Earth.com summary of Comstock et al., Addiction, 2026, kratom poison-center reports by state policy",https://www.earth.com/plants/surge-in-u-s-poison-center-calls-linked-to-natural-product/
+CPI,"U.S. Bureau of Labor Statistics, Consumer Price Index, annual averages (2017: 245.120; 2024: 313.689)",https://www.bls.gov/cpi/
+CDCMAP,"CDC, Kratom and Related Products Situation Summary, including the Figure 1 data table by state, 2025",https://www.cdc.gov/overdose-prevention/situation-summary/kratom.html
+BAN25,"Unanswered.io, Which states is kratom illegal in 2025? (secondary source)",https://unanswered.io/guide/states-kratom-illegal
+IDPH,"Tazewell County Health Department, 2023 Mortality Report, Appendix A (reprints Illinois Department of Public Health kratom deaths, 2018-2023)",https://tazewellhealth.org/DocumentCenter/View/2515/2023-Mortality-Report-Tazewell-County?bidId=
+FOX,"FOX Chicago via AOL, As kratom use surges, Illinois debates how to regulate the product (May 2026)",https://www.aol.com/news/kratom-surges-illinois-debates-regulate-225007004.html
+RITA,"Rita-Venugopal, Association Between State Kratom Policy Status and Kratom-Involved Overdose Deaths, 2020-2024, Substance Use & Misuse 61(13), 2026 (abstract)",https://pubmed.ncbi.nlm.nih.gov/42132298/
+KOL,"Commentary on Comstock et al.: Here we go again, 2026",https://pmc.ncbi.nlm.nih.gov/articles/PMC13486914/
+TFP,"Chattanooga Times Free Press, Countdown to Tennessee's kratom ban (June 2026)",https://www.timesfreepress.com/news/2026/jun/29/countdown-to-tennessees-kratom-ban-chattanooga/
+TN1649,"Tennessee Fiscal Review Committee, Fiscal Note SB1656/HB1649 (January 2026)",https://www.capitol.tn.gov//Bills/114/Fiscal/SB1656.PDF
+TN1647,"Tennessee Fiscal Review Committee, Fiscal Note SB1655/HB1647 (January 2026)",https://www.capitol.tn.gov/Bills/114/Fiscal/SB1655.pdf
+NC468,"North Carolina Fiscal Research Division, Fiscal Note HB468 v3 (June 2025)",https://library.ncleg.gov/Sessions/2025/FiscalNotes/House/PDF/HFN468v3.pdf
+CO072,"Colorado Legislative Council Staff, Fiscal Note SB25-072, revised (April 2025)",https://content.leg.colorado.gov/sites/default/files/documents/2025A/bills/fn/2025a_sb072_r1.pdf
+UT45,"Utah Legislature, Fiscal Note S.B. 45 (2026)",https://pf.utleg.gov/public-web/sessions/2026GS/fiscal-notes/SB0045.fn.pdf
+STATES,"All In Solutions, Kratom & 7-OH Laws by State (December 2026; secondary source)",https://www.allinsolutions.com/is-kratom-legal-by-state/
+LOCAL,"Whole Earth Gifts, Is Kratom Legal in Illinois? (2026; vendor site, secondary source)",https://www.wholeearthgifts.com/kratom-guide/kratom-legality/is-kratom-legal-in-illinois/
+RHB,"Rehab Seekers, Is Kratom Legal in Illinois? (2026; secondary source)",https://rehabseekers.com/resources/kratom-7oh-ban-illinois/
+CENSUS,"U.S. Census Bureau, Vintage 2024 population estimates",https://files.hawaii.gov/dbedt/census/popestimate/2024/state-pop/NST-EST2024-POP.pdf
+ILTAX,"Illinois Department of Revenue, Retailers' occupation and use tax rates (6.25% on general merchandise)",https://tax.illinois.gov/questionsandanswers/139.html
